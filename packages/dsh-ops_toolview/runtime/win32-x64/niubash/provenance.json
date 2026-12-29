@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "backend": "niubash",
+  "layout": "archive",
+  "upstreamVersion": "1.5.8",
+  "archive": "niubash-v1.5.8-win-x64.tar.gz",
+  "url": "https://github.com/unixwin/niubash/releases/download/v1.5.8/niubash-v1.5.8-win-x64.tar.gz",
+  "archiveSha256": "256bd2f3a3f2ce9c6abfd2fa85f099ec02ac3bc17cfa4bc2ad7a0c50cedbac61",
+  "archiveBytes": 35646887,
+  "executable": "niu.exe",
+  "executableSha256": "47b2766435918cd6fb20fbe588defdb5bd79f6e319b1512850680614a5a4b8e8"
+}

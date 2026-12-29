@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OPS 工具图标",
+    "description": "给每个 ops_* 工具配上与 DSH 内置对应工具相同的图标。"
+  }
+}

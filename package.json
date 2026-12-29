@@ -1,0 +1,19 @@
+{
+  "name": "dsh-ops-toolview",
+  "private": true,
+  "version": "1.0.0",
+  "description": "给 dsh-ops 的 ops_* 工具补上原版 DSH 同款图标：独立插件版与原版改版",
+  "license": "MITNC-1.0",
+  "author": "VZqwq",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VZqwq/dsh-ops-toolview.git"
+  },
+  "homepage": "https://github.com/VZqwq/dsh-ops-toolview#readme",
+  "bugs": {
+    "url": "https://github.com/VZqwq/dsh-ops-toolview/issues"
+  },
+  "scripts": {
+    "test": "node --test packages/dsh-plugin-ops_toolview/test.mjs"
+  }
+}

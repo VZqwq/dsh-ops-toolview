@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-plugin-ops_toolview
+      name: "@vzqwq/dsh-plugin-ops_toolview"
