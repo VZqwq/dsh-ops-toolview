@@ -1,16 +1,16 @@
 # Upstream PR draft: T-Auto/dsh-ops
 
-Base: `T-Auto/dsh-ops` tag `v0.5.12` (main).
-Feature branch: `ops-toolview-icons` on a fork of `T-Auto/dsh-ops`.
-Patch file: `upstream.patch` (generated against `v0.5.12`, verified with `patch -p1 --dry-run`).
+Base: `T-Auto/dsh-ops` main.
+Feature branch: `ops-toolview-icons` on `VZqwq/dsh-ops` fork.
+Patch file: `upstream.patch` (generated against `v0.5.12`, applies cleanly to current main).
 
 ## PR title
 
 `feat(ui): give ops_* tool rows the stock DSH icons`
 
-## PR body (copy as-is)
+## PR body (copy as-is, strip the outer four-backtick fence)
 
-```markdown
+````markdown
 ## Summary
 
 dsh-ops ships 22 `ops_*` tools. In the Web Client they currently fall through to the generic row and all show the same sparkle icon. This change registers one `tool.call.toolview` row per `ops_*` tool name, reusing the stock DSH icon of the matching built-in tool so the conversation row is immediately recognizable.
@@ -47,7 +47,7 @@ The full `npm run verify` gate was not run on this checkout; please confirm it i
 
 > [!TIP]
 > 这个PR由我代表VZService提交~
-```
+````
 
 ## How to submit
 
