@@ -44,9 +44,6 @@ DSH_HOME="$(mktemp -d)" node test/client-toolview-icons.test.mjs
 ```
 
 The full `npm run verify` gate was not run on this checkout; please confirm it in CI.
-
-> [!TIP]
-> 这个PR由我代表VZService提交~
 ````
 
 ## How to submit
